@@ -1,0 +1,750 @@
+@font-face {
+    font-family: airBnbFont;
+    src: url('/assets/AirbnbCereal_W_Bk.otf');
+}
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: airBnbFont;
+}
+html{
+    width: 100%;
+    overflow-x: hidden;
+}
+body{
+    width: 100%;
+    overflow-x: hidden;
+}
+.container{
+    height: 100vh;
+    width: 100%;
+    position: relative;
+}
+.help{
+    position: sticky;
+    z-index: 16;
+    width: 100%;
+    background-color: #E7E7E2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 23px 0px;
+    
+}
+.help a{
+    text-decoration: underline;
+    font-size: 15px;
+    font-weight: 590;
+}
+.first{
+    width: 100%;
+}
+nav{
+    top: 0px;
+    display: flex;
+    flex-direction: column;
+    position: fixed;
+    z-index: 15;
+    width: 100%;
+    background-color: white;
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+.main-nav{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    height: 168px;
+    border-bottom: 1px solid #DDDDDD;
+}
+hr{
+    border: 1px solid #DDDDDD;
+}
+.stays{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 80px;
+    padding: 0px 80px 0px;
+}
+.stays .logo {
+    color: #FF385C;
+}
+.stays .logo path{
+    fill: #FF385C;
+}
+.logo2{
+    display: none;
+    fill: #FF385C;
+}
+.mid{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-left: 210px;
+}
+.mid a{
+    font-weight: bold;
+    color: rgb(34, 34, 34);
+    font-size: 17px;
+}
+.mid div a{
+    font-weight: 100;
+    color: rgba(24, 24, 24, 0.701);
+
+}
+.mid div{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: white;
+    height: 45px;
+    width: 130px;
+    border-radius: 25px;
+}
+.mid div:hover{
+    background-color: rgba(211, 211, 211, 0.27);
+}
+.buttons{
+    display: flex;
+    align-items: center;
+    gap: 2px;
+}
+.yourhome{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 40px;
+    width: 150px;
+    border-radius: 25px;
+    border: none;
+    font-size: 14px;
+    font-weight: bold;
+    background-color: white;
+}
+.yourhome:hover{
+    background-color: #F7F7F7;
+}
+.web{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: white;
+    height: 40px;
+    width: 45px;
+    border-radius: 45px;
+    border: none;
+}
+.web:hover {
+    background-color: #F7F7F7;
+}
+.person{
+    height: 48px;
+    width: 85px;
+    background-color: white;
+    border: 1px solid rgba(24, 24, 24, 0.133);
+    border-radius: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0px 7px 0px 14px;
+}
+.person:hover {
+    box-shadow: 0px 3px 3px lightgray;
+}
+.person .account {
+    width: 32px;
+    height: 32px;
+    color: #222222;
+}
+.where{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+.where .locate{
+    height: 64px;
+    width: 55.5%;
+    box-shadow:  0 3px 10px rgba(75, 74, 74, 0.28);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 32px;
+    background-color: white;
+    border: 1px solid whitesmoke;
+}
+.destination{
+    width: 35%;
+    height: 100%;
+    padding: 14px 0px 14px;
+}
+.destination:hover {
+    background-color: #DDDDDD;
+    border-radius: 32px;
+}
+.destination:hover .inside {
+    border-left: none;
+}
+.destination .inside{
+    height: 95%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    padding: 0px 32px;
+    border-right: 1px solid #DDDDDD;
+}
+.locate label{
+    font-size: 12px;
+    color: #222222;
+    font-weight: bold;
+}
+.inside input{
+    border: none;
+    background-color: inherit;
+    font-size: 15px;
+    width: auto;
+}
+.check{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 16%;
+    height: 100%;
+    padding: 0px 0px 0px 24px;   
+}
+.check .inside{
+    width: 100%;
+    border-right: 1px solid  #DDDDDD;
+    
+}
+.check:hover {
+    background-color: #DDDDDD;
+    border-radius: 32px;
+}
+.none{
+    width: 35%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 0px;
+}
+.none .in{
+    height: 100%;
+    width: 70%;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    padding: 0px 32px;
+}
+.in label{
+    font-size: 13px;
+    color: #222222;
+    font-weight: bold;
+}
+.in input{
+    border: none;
+    background-color: inherit;
+    font-size: 15px;
+}
+.search{
+    height: 50px;
+    width: 50px;
+    background-color: #FF385C;
+    border-radius: 100%;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    margin-right: 10px;
+}
+.where .search:hover{
+    background-color: #E51D56;
+}
+.tab-nav{
+    padding: 15px 25px 13px;
+    display: none;
+}
+.finds{
+    height: 55px;
+    width: 100%;
+    box-shadow:  0 3px 10px rgba(75, 74, 74, 0.28);
+    padding: 10px 20px;
+    border-radius: 32px;
+    background-color: white;
+    border: 1px solid whitesmoke;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.finds svg{
+    height: 55px;
+}
+.tab-nav .finds .where-to{
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+}
+.tab-nav .finds .where-to .any{
+    display: flex;
+    align-items: center;
+    padding-top: 2px;
+    gap: 5px;
+    color: #6A6A6A;
+}
+.finds .where-to .any div{
+    height: 2px;
+    width: 2px;
+    background-color: #222222;
+    border-radius: 100%;
+}
+.finds .where-to  h3{
+    font-size: 14px;
+}
+.finds .where-to .any p{
+    font-size: 12px;
+}
+.places{
+    height: 90px;
+    /* width: 100%; */
+    background-color: white;
+    padding: 26px 80px 0px 80px;
+    display: flex;
+    overflow-x: scroll;
+    gap: 55px;  
+}
+.places::-webkit-scrollbar {
+    display: none;
+}
+.places div{
+    height: 100%;
+    width: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    align-items: center;
+    color: #B0B0B0;
+    
+}
+.places div:hover{
+    border-bottom: 3px solid #B0B0B0;
+    color: #222222;
+}
+.places div:hover p{
+   
+    color: #222222;
+}
+.places div a img {
+    height: 24px;
+    width: 24px;
+    color: #B0B0B0;
+}
+.places div p {
+    font-size: 12px;
+    padding-top: 4px;
+    font-weight: 600;
+    width: 100%;
+    color: #a1a0a0;
+}
+.places div:nth-child(2) p{
+    color: #222222;
+}
+.places div:nth-child(2) {
+    border-bottom: 3px solid #222222;
+}
+nav .scroller{
+    background-color: white;
+    height: 32px;
+    width: 32px;
+    border: 1px solid grey;
+    border-radius: 100%;
+    position: absolute;
+    top: 75%;
+    left: 95%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow:  0 3px 18px rgb(252, 252, 252);
+}
+nav .scroller:hover{
+    box-shadow:  0 3px 16px rgba(75, 74, 74, 0.28);
+    transform: scale(1.03);
+}
+
+.pics{
+    /* width: 100%; */
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    row-gap: 40px;
+    padding: 0px 80px 0px;
+    position: relative;
+}
+.first-one{
+    padding-top: 275px;
+}
+.pics .picture{
+    height: 379px;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+}
+.upload{
+    height: 32px;
+    width: 32px;
+    border-radius: 100%;
+    border: none;
+    position: absolute;
+    top: 10px;
+    left: 235px;
+    background-color: #e1e1e1f0;
+    display: flex;
+    align-items: center;
+    justify-content: center; 
+}
+.uploads:hover {
+    background-color: white;
+    height: 34px;
+    width: 34px;
+}
+.move{
+    height: 30px;
+    width: 30px;
+    border: none;
+    background-color: rgba(255, 255, 255, 0.905);
+    position: absolute;
+    border-radius: 100%;
+    top: 143px;
+    left: 278px; 
+    display: none;
+}
+.move:hover {
+    background-color: white;
+    height: 32px;
+    width: 32px;
+}
+.dots{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    position: absolute;
+    top: 285px;
+    right: 135px;
+    height: 5px;
+}
+.dot{
+    height: 5px;
+    width: 5px;
+    background-color: #e1e1e1f0;
+    border-radius: 100%;
+}
+.first{
+    background-color: white;
+}
+.last{
+    height: 4px;
+    width: 4px;
+}
+.picture:hover .move{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.picture:hover .move svg {
+    display: block;
+}
+.pics .picture img{
+    width: 100%;
+    height: 80%;
+    border-radius: 10px;
+    object-fit: cover;
+}
+.info{
+    width: 100%;
+    height: 20%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    padding: 10px 0px 0px;
+}
+.info .dark{
+    color: #222222;
+    font-size: 15px;
+    font-weight: bold;
+}
+.info p{
+    color: grey;
+    font-size: 15px;
+}
+.header{
+    height: 110px;
+    padding: 52px 80px 0px;
+    color: #222222;
+    font-size: 22px;
+    letter-spacing: normal; 
+}
+.header h2{
+    font-weight: 600;
+    font-size: 32px;
+}
+.footer{
+    height: auto;
+    background-color: #F7F7F7;
+    width: 100%;
+    margin-top: 50px;
+}
+.footer a{
+    font-size: 15px;
+    font-weight: 600;
+}
+.inspo{
+    display: flex;
+    flex-direction: column;
+    padding: 53px 80px 0px;
+}
+.foot-links .inspo h3{
+    font-size: 22px;
+    font-weight: 600;
+    color: #222222;
+}
+.button-links{
+    padding-top: 25px;
+    display: flex;
+    gap: 25px;
+    border-bottom: 1px solid #DDDDDD;
+}
+.button-links button{
+    border: none;
+    background-color: #F7F7F7;
+    color: rgb(106, 106, 106);
+    padding-bottom: 15px;
+}
+.button-links button:first-child{
+    border-bottom: 2px solid black;
+    color: #222222;
+}
+.button-links button:first-child a{
+    color: #222222;
+}
+.button-links button:hover{
+    border-bottom: 2px solid black;
+}
+.button-links button a{
+    font-size: 14px;
+    font-weight: 600;
+    color: rgb(106, 106, 106);
+}
+.areas{
+    display: grid;
+    padding: 30px 80px 44px;
+    grid-template-columns: repeat(6,1fr);
+    column-gap: 40px;
+    row-gap: 25px;
+    align-items: start;
+    border-bottom: 1px solid #DDDDDD;
+}
+.area{
+    display: flex;
+    flex-direction: column;
+}
+.show{
+    display: flex;
+    gap: 5px;
+    align-items: center;
+}
+.show a{
+    font-size: 14px;
+    color: #222222;
+    text-decoration-line: underline;
+}
+.area a{
+    font-size: 14px;
+    color: #222222;
+}
+.areas .area .light{
+    font-size: 14.5px;
+    font-weight: 400;
+    color: rgb(106, 106, 106);
+    padding-top: 1px;
+}
+.host-links{
+    padding: 0px 80px 0px;
+}
+.hosts{
+    padding: 48px 0px 48px;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 30px;
+    border-bottom: 1px solid #DDDDDD;
+}
+.host{
+    display: flex;
+    flex-direction: column;
+    
+}
+.host p{
+    font-size: 14px;
+    font-weight: 600;
+    color: #222222;
+}
+.host a{
+    font-size: 14.5px;
+    color: rgb(34, 34, 34);
+    padding-top: 15px;
+    font-weight: 400;
+}
+.host a:hover{
+    text-decoration-line: underline;
+}
+.reach{
+    padding: 25px 80px;
+    display: flex;
+    justify-content: space-between;
+}
+.reach a:hover{
+    text-decoration-line: underline;
+}
+.terms{
+    display: flex;
+    align-items: center;
+    gap: 7.8px;
+}
+.terms div{
+    height: 2px;
+    width: 2px;
+    border-radius: 100%;
+    background-color: rgb(106, 106, 106);
+    position: relative;
+    top: 0.5px;
+}
+.terms p{
+    font-size: 14.5px;
+    font-weight: 400;
+    color: rgb(34, 34, 34);
+}
+.terms a{
+    font-size: 14.5px;
+    color: #222222;
+    font-weight: 400;
+}
+.social{
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+.social a{
+    font-size: 14px;
+    color: #222222;
+    font-weight: 600;
+}
+.lang{
+    display: flex;
+    align-items: center;
+    gap: 6.5px;
+}
+.lang svg{
+    color: #222222;
+}
+.lang a{
+    font-size: 14px;
+    color: #222222;
+    font-weight: 600;
+}
+.lang .ready{
+    text-decoration-line: underline;
+}
+.lang span{
+    font-weight: 600;
+    color: #222222;
+}
+.media{
+    display: flex;
+    gap: 16px;
+}
+.media svg{
+    color: #222222;
+}
+.tab{
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    display: none;
+}
+.tab .social{
+    gap: 30px;
+}
+.tab .term{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+}
+.line p{
+    font-size: 14.5px;
+    font-weight: 400;
+    color: rgb(34, 34, 34);
+}
+.tab .term .agree{
+    display: flex;
+    gap: 7.8px;
+}
+.agree a{
+    font-size: 14.5px;
+    color: #222222;
+    font-weight: 400;
+}
+.tab .term .agree div{
+    height: 2px;
+    width: 2px;
+    border-radius: 100%;
+    background-color: rgb(106, 106, 106);
+    position: relative;
+    top: 8px;
+}
+.mini-nav{
+    background-color: white;
+    width: 100%;
+    border-top: 1px solid #DDDDDD;
+    display: flex;
+    justify-content: center;
+    gap: 75px;
+    display: none;
+    padding: 15px 0px 10px;
+    position: sticky;
+    bottom: 0;
+
+}
+.mini-nav div{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+}
+.mini-nav div a{
+    font-size: 10.5px;
+    color: #222222;
+}
+.mini-nav div svg{
+    color: #222222;
+}
+.mini-nav div:hover a{
+    color: #E51D56;
+}
+.mini-nav div:hover svg{
+    color: #E51D56;
+}
+.mini-nav div:first-child a{
+    color: #E51D56;
+}
+.mini-nav div:first-child svg{
+    color: #E51D56;
+}
